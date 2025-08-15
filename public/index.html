@@ -4,24 +4,246 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Malia 3.0</title>
-    <link rel="icon" type="image/x-icon" href="/public/favicon.ico" />
-    <link rel="stylesheet" href="/public/styles.css" />
-    <script src="/public/app.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="/favicon_io/favicon.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicon_io/favicon-16x16.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/favicon_io/android-chrome-192x192.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="512x512"
+      href="/favicon_io/android-chrome-512x512.png"
+    />
+    <link rel="manifest" href="/favicon_io/site.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js" defer></script>
+    <script src="/sparkle.js" defer></script>
   </head>
   <body>
-    <header>
-      <h1>Welcome to Malia 3.0</h1>
-    </header>
-    <main>
-      <section>
-        <h2>About</h2>
-        <p>
-          Malia 3.0 is a revolutionary platform that enhances your productivity.
+    <div class="ie-window">
+      <div class="ie-titlebar">
+        <div class="ie-title">
+          <img
+            alt="IE"
+            src="data:image/svg+xml;utf8,
+      <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'>
+        <circle cx='8' cy='8' r='7' fill='%23ffffff'/>
+        <text x='8' y='11' font-family='Verdana' font-size='9' text-anchor='middle' fill='%230a5cc0'>e</text>
+      </svg>"
+          />
+          Microsoft Internet Explorer
+        </div>
+        <div class="ie-cap">
+          <div class="ie-btn">_</div>
+          <div class="ie-btn">□</div>
+          <div class="ie-btn close">×</div>
+        </div>
+      </div>
+
+      <div class="ie-menubar">
+        <div><span>F</span>ile</div>
+        <div><span>E</span>dit</div>
+        <div><span>V</span>iew</div>
+        <div><span>F</span>avorites</div>
+        <div><span>T</span>ools</div>
+        <div><span>H</span>elp</div>
+      </div>
+
+      <div class="ie-toolbar">
+        <div class="ie-toolbtn">⟵ Back</div>
+        <div class="ie-toolbtn">⟶ Forward</div>
+        <div class="ie-toolbtn">⟲ Refresh</div>
+        <div class="ie-toolbtn">⛔ Stop</div>
+        <div class="ie-toolbtn">⌂ Home</div>
+
+        <div class="ie-address">
+          <label>Address</label>
+          <input
+            value="http://www.geocities.com/party-portal"
+            aria-label="Address bar"
+          />
+          <button class="ie-toolbtn go">Go</button>
+        </div>
+      </div>
+
+      <div class="ie-content">
+        <h1
+          style="
+            text-align: center;
+            color: #ff3df2;
+            text-shadow: 0 0 8px #39ff14;
+          "
+        >
+          🌟 You’ve entered…
+          <span style="color: #39ff14">Malia’s 30th Birthday Zone!</span> 🌟
+        </h1>
+        <div style="text-align: center; margin: 12px 0">
+          <img src="/img/90sBaby.gif" class="gif-float" alt="90's Baby" />
+        </div>
+
+        <p
+          style="
+            max-width: 620px;
+            margin: 12px auto;
+            text-align: center;
+            line-height: 1.5;
+          "
+        >
+          Join us for a day of friends, music, and sun 💖
         </p>
-      </section>
-    </main>
-    <footer>
-      <p>&copy; 2023 Malia 3.0</p>
-    </footer>
+        <section
+          style="
+            max-width: 620px;
+            margin: 24px auto;
+            line-height: 1.6;
+            text-align: center;
+          "
+        >
+          <h2 style="color: #39ff14; text-shadow: 0 0 6px #ff3df2">
+            🎶 The Plan 🎶
+          </h2>
+          <p>
+            We’re celebrating Malia’s big 3–0 by soaking up the vibes at the
+            <a
+              href="https://www.goldenhoursdenver.com/?mc_cid=40cd20d9f0&mc_eid=3e99358e5f"
+              target="_blank"
+              style="color: #ff3df2; text-decoration: underline"
+            >
+              Golden Hours Music Festival
+            </a>
+            in Denver!
+          </p>
+          <p>
+            Meet us in Riverfront Park <strong>at 1:30 PM</strong> to grab a
+            spot together before the music starts. We’ll be updating the map
+            below with the exact pin <em>day-of</em> so you can find us easily.
+          </p>
+          <p>Bring your blankets, snacks, and your Y2K vibes!</p>
+        </section>
+
+        <section id="map" style="max-width: 820px; margin: 24px auto">
+          <h2
+            style="
+              text-align: center;
+              color: #39ff14;
+              text-shadow: 0 0 6px #ff3df2;
+            "
+          >
+            📍 Where We’ll Be
+          </h2>
+          <p style="text-align: center; opacity: 0.9">
+            We’ll set the exact pin day-of. Check here before you head out.
+          </p>
+          <div
+            id="mapEl"
+            style="height: 360px; border: 2px outset #66f; border-radius: 6px"
+          ></div>
+
+          <div
+            style="
+              display: flex;
+              gap: 8px;
+              justify-content: center;
+              margin-top: 10px;
+              flex-wrap: wrap;
+            "
+          >
+            <button id="signInBtn" class="ie-toolbtn">🔑 Admin Sign In</button>
+            <button id="movePinBtn" class="ie-toolbtn" hidden>
+              🖱 Move Pin
+            </button>
+            <button id="useLocationBtn" class="ie-toolbtn" hidden>
+              📡 Use My Location
+            </button>
+          </div>
+        </section>
+
+        <link
+          rel="stylesheet"
+          href="https://unpkg.com/leaflet/dist/leaflet.css"
+        />
+
+        <section id="guestbook" style="max-width: 720px; margin: 24px auto">
+          <h2
+            style="
+              text-align: center;
+              color: #39ff14;
+              text-shadow: 0 0 6px #ff3df2;
+            "
+          >
+            💌 Sign the Guestbook
+          </h2>
+
+          <form id="postForm" style="display: grid; gap: 8px; margin: 12px 0">
+            <input
+              id="name"
+              placeholder="Name (optional)"
+              maxlength="40"
+              style="
+                padding: 8px;
+                border: 2px inset #88f;
+                background: #000020;
+                color: #fff;
+                border-radius: 4px;
+              "
+            />
+            <textarea
+              id="message"
+              placeholder="Leave a note…"
+              maxlength="300"
+              required
+              style="
+                padding: 8px;
+                border: 2px inset #88f;
+                background: #000020;
+                color: #fff;
+                border-radius: 4px;
+                height: 88px;
+              "
+            ></textarea>
+            <button
+              type="submit"
+              class="ie-toolbtn"
+              style="justify-self: start"
+            >
+              Post
+            </button>
+            <small id="postHint" style="opacity: 0.8"
+              >Be nice, keep it short (300 chars). 💖</small
+            >
+          </form>
+
+          <ul
+            id="posts"
+            style="list-style: none; padding: 0; display: grid; gap: 8px"
+          ></ul>
+        </section>
+      </div>
+
+      <div class="ie-status">
+        <div>Done</div>
+        <div>Internet | 128-bit | 100%</div>
+      </div>
+    </div>
   </body>
 </html>

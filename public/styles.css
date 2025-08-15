@@ -1,0 +1,175 @@
+:root {
+    --win-bg: #d4d0c8;
+    --title-blue: #0a5cc0;
+    --title-blue2: #2a74d1;
+    --btn-face: #ece9d8;
+    --btn-edge-dark: #404040;
+    --btn-edge-mid: #808080;
+    --btn-edge-light: #ffffff;
+    --text: #000;
+    --status: #003399;
+  }
+  .ie-window {
+    border: 2px solid var(--btn-edge-dark);
+    background: var(--win-bg);
+    box-shadow: 0 0 0 1px var(--btn-edge-mid), 0 0 0 2px var(--btn-edge-light);
+    font-family: Verdana, Arial, sans-serif;
+  }
+
+  /* Title bar */
+  .ie-titlebar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    color: #fff;
+    padding: 2px 6px;
+    background: linear-gradient(0deg, var(--title-blue), var(--title-blue2));
+    user-select: none;
+  }
+  .ie-title {
+    display: flex; align-items: center; gap: 6px;
+    font-weight: bold; font-size: 13px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .ie-title img { width: 16px; height: 16px; image-rendering: pixelated; }
+
+  .ie-cap {
+    display: flex; gap: 2px;
+  }
+  .ie-btn {
+    width: 18px; height: 18px; line-height: 14px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border: 1px solid var(--btn-edge-dark);
+    background: var(--btn-face);
+    box-shadow:
+      inset -1px -1px 0 var(--btn-edge-mid),
+      inset 1px 1px 0 var(--btn-edge-light);
+    font-size: 12px; color: #000;
+  }
+  .ie-btn.close { background: #c0504d; color: #fff; border-color: #6b1a18; }
+
+  .ie-menubar {
+    display: flex; gap: 16px; padding: 2px 8px;
+    font-size: 12px; color: #000;
+    border-top: 1px solid var(--btn-edge-light);
+    border-bottom: 1px solid var(--btn-edge-mid);
+    background: var(--win-bg);
+  }
+  .ie-menubar span { text-decoration: underline; } 
+
+  .ie-toolbar {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    align-items: center; padding: 6px 8px;
+    background: #f3f2ee;
+    border-top: 1px solid var(--btn-edge-light);
+    border-bottom: 1px solid var(--btn-edge-mid);
+    font-size: 12px;
+  }
+  .ie-toolbtn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 6px; border: 1px solid var(--btn-edge-dark);
+    background: var(--btn-face);
+    box-shadow:
+      inset -1px -1px 0 var(--btn-edge-mid),
+      inset 1px 1px 0 var(--btn-edge-light);
+    cursor: default;
+  }
+  .ie-address {
+    display: flex; align-items: center; gap: 6px; margin-left: auto;
+  }
+  .ie-address label { color: #000; }
+  .ie-address input {
+    width: min(52vw, 380px);
+    padding: 2px 4px; border: 1px solid var(--btn-edge-dark);
+    background: #fff; color: #000; font-family: inherit; font-size: 12px;
+    box-shadow: inset 1px 1px 0 var(--btn-edge-light);
+  }
+  .ie-address .go { padding: 2px 10px; }
+
+  .ie-content {
+    background: #000; 
+    color: #fff;
+    min-height: 420px;
+    border-top: 1px solid var(--btn-edge-light);
+    border-bottom: 1px solid var(--btn-edge-mid);
+    padding: 24px;
+  }
+
+  .ie-status {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 2px 6px; font-size: 11px; color: var(--status);
+    background: var(--win-bg);
+    border-top: 1px solid var(--btn-edge-light);
+  }
+
+  @media (max-width: 520px){
+    .ie-address { flex-basis: 100%; margin-left: 0; }
+    .ie-address input { width: 100%; }
+  }
+
+   html, body { height: 100%; margin: 0; }
+  .ie-window {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;                    
+  }
+
+  .ie-titlebar, .ie-menubar, .ie-toolbar, .ie-status { flex: 0 0 auto; }
+
+  .ie-content {
+    flex: 1 1 auto;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+
+  padding-bottom: calc(120px + env(safe-area-inset-bottom));
+  }
+
+  .ie-content { 
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+    padding-left:  calc(24px + env(safe-area-inset-left));
+    padding-right: calc(24px + env(safe-area-inset-right));
+  }
+
+  .ie-address input { width: min(60vw, 700px); }
+
+.spark {
+  position: fixed;
+  pointer-events: none;
+  width: 0; height: 0;
+}
+
+.spark::before,
+.spark::after {
+  content: '✦';
+  position: absolute;
+  top: 0; left: 0;
+  font-size: 9px;
+}
+
+.spark::before {
+  color: transparent;
+  text-shadow: 0 0 3px "#fafae"; 
+}
+
+.spark::after {
+  color: yellow;
+}
+
+.gif-float {
+    width: 300px; 
+}
+body {
+  padding-bottom: 80px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding-bottom: 120px; 
+  }
+}
+
+#posts {
+  padding-bottom: 80px;
+}
